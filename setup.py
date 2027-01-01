@@ -51,7 +51,7 @@ setup(
     install_requires=[
         'django>=1.8',
         'django-braces>=1.11.0',
-        'oauthlib==2.0.1',
+        'oauthlib>=4.0.1,<5',
         'six',
     ],
     zip_safe=False,
